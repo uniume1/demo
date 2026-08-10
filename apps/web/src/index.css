@@ -1,1 +1,4 @@
 @import "@demo-21/ui/globals.css";
+body {
+  margin: 0;
+}
